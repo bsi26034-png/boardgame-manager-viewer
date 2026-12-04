@@ -1,0 +1,133 @@
+{
+  "format": "boardgame-manager-public-catalog",
+  "version": 1,
+  "genres": [
+    {
+      "id": "builtin-01",
+      "name": "拡大再生産"
+    },
+    {
+      "id": "builtin-02",
+      "name": "セットコレクション"
+    },
+    {
+      "id": "builtin-03",
+      "name": "タイル配置"
+    },
+    {
+      "id": "builtin-04",
+      "name": "ドラフト"
+    },
+    {
+      "id": "builtin-05",
+      "name": "デッキ構築"
+    },
+    {
+      "id": "builtin-06",
+      "name": "ワーカープレイスメント"
+    },
+    {
+      "id": "builtin-07",
+      "name": "陣取り"
+    },
+    {
+      "id": "builtin-08",
+      "name": "協力"
+    },
+    {
+      "id": "builtin-09",
+      "name": "推理"
+    },
+    {
+      "id": "builtin-10",
+      "name": "正体隠匿"
+    },
+    {
+      "id": "builtin-11",
+      "name": "トリックテイキング"
+    },
+    {
+      "id": "builtin-12",
+      "name": "エンジンビルド"
+    },
+    {
+      "id": "builtin-13",
+      "name": "ダイス"
+    },
+    {
+      "id": "builtin-14",
+      "name": "パーティー"
+    },
+    {
+      "id": "builtin-15",
+      "name": "アブストラクト"
+    }
+  ],
+  "games": [
+    {
+      "id": "1794462221001-qqmdr1cxx2o",
+      "title": "スプレンダー",
+      "gameType": "base",
+      "minPlayers": 2,
+      "maxPlayers": 4,
+      "recommendedPlayers": [
+        3,
+        4
+      ],
+      "minutes": 30,
+      "genreIds": [
+        "builtin-01",
+        "builtin-02"
+      ],
+      "status": "owned",
+      "favorite": true,
+      "notes": "宝石を集め、15点集めることを目指す",
+      "sortOrder": 0,
+      "photo": "images/000001-6f2bd6ffbe85f23d7c6a55cdaa20958aaf51b55d0717d9782d8a03ca35495dc7.jpg"
+    },
+    {
+      "id": "1794466378993-0g2ucmp2ozz6",
+      "title": "アズール",
+      "gameType": "base",
+      "minPlayers": 2,
+      "maxPlayers": 4,
+      "recommendedPlayers": [],
+      "minutes": 45,
+      "genreIds": [
+        "builtin-03",
+        "builtin-04"
+      ],
+      "status": "owned",
+      "favorite": false,
+      "notes": "ドラフトでタイルを取り、きれいに配置して最も高い点数を取ることを目指す",
+      "sortOrder": 1,
+      "photo": "images/000002-bd1d7fa90fa368936864cf58416162ebe1c6d2712c3667415ca01f0ba76f92cb.jpg"
+    },
+    {
+      "id": "1796368726709-prvtz0faahl",
+      "title": "スプレンダーシルクロード",
+      "gameType": "expansion",
+      "minPlayers": 2,
+      "maxPlayers": 4,
+      "recommendedPlayers": [
+        3,
+        4
+      ],
+      "minutes": 45,
+      "genreIds": [
+        "builtin-01",
+        "builtin-02"
+      ],
+      "status": "owned",
+      "favorite": false,
+      "notes": "",
+      "sortOrder": 2,
+      "photo": null,
+      "baseGameId": "1794462221001-qqmdr1cxx2o",
+      "inheritPlayers": true,
+      "inheritRecommendedPlayers": false,
+      "inheritMinutes": false,
+      "inheritGenres": true
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "format": "boardgame-manager-public-release",
+  "version": 1,
+  "releaseId": "e0585202-4ec1-4aef-ac2c-39bb7295dc9c",
+  "exportedAt": "2026-12-04T07:33:18.379Z",
+  "counts": {
+    "games": 3,
+    "baseGames": 2,
+    "expansions": 1,
+    "genres": 15,
+    "photos": 2,
+    "files": 4
+  },
+  "files": {
+    "games": {
+      "name": "games.json",
+      "size": 2950,
+      "sha256": "b2597d37be3f5dff12b17674d0f9f1aecc1746194952b651dd91028da4a42689"
+    },
+    "images": "images/"
+  },
+  "photos": [
+    {
+      "gameId": "1794462221001-qqmdr1cxx2o",
+      "fileName": "images/000001-6f2bd6ffbe85f23d7c6a55cdaa20958aaf51b55d0717d9782d8a03ca35495dc7.jpg",
+      "mimeType": "image/jpeg",
+      "size": 471905,
+      "sha256": "6f2bd6ffbe85f23d7c6a55cdaa20958aaf51b55d0717d9782d8a03ca35495dc7"
+    },
+    {
+      "gameId": "1794466378993-0g2ucmp2ozz6",
+      "fileName": "images/000002-bd1d7fa90fa368936864cf58416162ebe1c6d2712c3667415ca01f0ba76f92cb.jpg",
+      "mimeType": "image/jpeg",
+      "size": 601306,
+      "sha256": "bd1d7fa90fa368936864cf58416162ebe1c6d2712c3667415ca01f0ba76f92cb"
+    }
+  ]
+}
