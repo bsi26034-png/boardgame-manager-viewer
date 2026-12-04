@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>ボドゲ閲覧</title>
+  <meta name="theme-color" content="#526c43">
+  <meta name="description" content="公開されたボードゲーム情報を検索・閲覧するアプリです。">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="ボドゲ閲覧">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="viewer.css">
+  <script src="catalog.js" defer></script>
+  <script src="vendor/qrcode-generator.js" defer></script>
+  <script src="public-data.js" defer></script>
+  <script src="storage.js" defer></script>
+  <script src="viewer-app.js" defer></script>
+  <script src="pwa.js" defer></script>
+</head>
+<body>
+  <header>
+    <div><div class="brand">⚄ ボドゲ閲覧</div><span>PUBLIC BOARD GAME CATALOG</span></div>
+    <button id="settings-open" class="header-settings" type="button" aria-label="設定を開く">⚙</button>
+  </header>
+  <main>
+    <p id="data-status" class="data-status" role="status" aria-live="polite"></p>
+    <section id="home-screen" class="app-screen">
+      <div class="screen-heading"><div><p class="eyebrow">BOARD GAME CATALOG</p><h1>ボードゲームを見つける</h1><p>公開されているゲーム情報を閲覧できます。</p></div></div>
+    </section>
+    <section id="search-screen" class="app-screen" hidden>
+      <div class="screen-heading"><div><p class="eyebrow">FIND A GAME</p><h1>ゲームを検索</h1></div></div>
+      <div class="filters">
+        <label>ゲームを検索<input id="search" type="search" placeholder="ゲーム名・メモで検索"></label>
+        <label>所有状況<select id="status-filter"><option value="all">すべて</option><option value="owned">持っている</option><option value="wishlist">気になる</option></select></label>
+      </div>
+      <details class="search-details">
+        <summary>詳細検索</summary>
+        <div class="search-options">
+          <label>人数検索<select id="player-mode"><option value="supported">対応人数</option><option value="recommended">おすすめ人数</option></select></label>
+          <label>人数<select id="player-count"><option value="">指定なし</option></select></label>
+          <label>プレイ時間<select id="minutes-mode"><option value="">指定なし</option><option value="limit">上限を指定</option></select><input id="minutes-limit" type="number" min="1" max="10000" inputmode="numeric" placeholder="分" hidden></label>
+          <label>時間による分類<select id="minutes-category"><option value="all">すべて</option><option value="light">軽量級（30分未満）</option><option value="medium">中量級（30〜60分）</option><option value="heavy">重量級（60分超）</option></select><small class="search-time-hint">時間の目安であり、ルールの複雑さではありません。</small></label>
+          <fieldset class="search-genres"><legend>ジャンル（複数選択可）</legend><div id="search-genres" class="search-genre-options"></div></fieldset>
+          <label class="favorite-filter"><input id="favorites-only" type="checkbox">お気に入りだけ表示</label>
+          <label class="expansion-filter"><input id="include-expansions" type="checkbox" checked>拡張も検索対象にする</label>
+          <button id="reset-search" class="secondary" type="button">検索条件をリセット</button>
+        </div>
+      </details>
+    </section>
+    <section id="favorites-screen" class="app-screen" hidden>
+      <div class="screen-heading"><div><p class="eyebrow">YOUR FAVORITES</p><h1>お気に入り</h1><p>この端末にのみ保存されます。</p></div></div>
+    </section>
+    <section id="detail-screen" class="app-screen" hidden>
+      <button id="detail-back" class="secondary back-button" type="button">‹ 戻る</button>
+      <div id="detail-content"></div>
+    </section>
+    <section id="settings-screen" class="app-screen" hidden>
+      <div class="screen-heading"><div><p class="eyebrow">SETTINGS</p><h1>設定</h1></div></div>
+      <button id="settings-back" class="secondary back-button" type="button">‹ 戻る</button>
+      <section class="settings-panel" aria-labelledby="refresh-title">
+        <h2 id="refresh-title">公開データ</h2>
+        <p id="last-updated">最終更新日時: 未取得</p>
+        <button id="refresh-data" class="primary" type="button">公開データを更新</button>
+        <p id="refresh-message" role="status" aria-live="polite"></p>
+      </section>
+      <section class="settings-panel app-share-panel" aria-labelledby="share-title">
+        <h2 id="share-title">URLを共有</h2>
+        <p>この閲覧用アプリのURLを共有できます。</p>
+        <div class="app-share-actions">
+          <button id="share-app" type="button">共有する</button>
+          <button id="copy-url" type="button">URLをコピー</button>
+        </div>
+        <p id="share-message" role="status" aria-live="polite"></p>
+        <label for="app-url">公開URL</label>
+        <input id="app-url" type="url" readonly>
+        <div class="app-share-qr">
+          <p>閲覧用アプリを開くQRコード</p>
+          <canvas id="app-qr" role="img" aria-label="ボドゲ閲覧のURLを開くQRコード"></canvas>
+        </div>
+      </section>
+      <details class="settings-panel guide-disclosure">
+        <summary>インストール方法</summary>
+        <p>最初にオンラインで閲覧用アプリを開きます。画面が表示されてデータの取得が終わったら、ブラウザーのメニューからホーム画面に追加してください。</p>
+        <h3>iPhone（Safari）</h3><ol><li>共有ボタンをタップします。</li><li>「ホーム画面に追加」を選んで追加します。</li></ol>
+        <h3>Android（Chrome）</h3><ol><li>右上のメニューを開きます。</li><li>「アプリをインストール」または「ホーム画面に追加」を選びます。</li></ol>
+        <p>ブラウザーの対応状況や表示名は、OS・バージョンにより異なる場合があります。</p>
+      </details>
+      <details class="settings-panel guide-disclosure">
+        <summary>使い方ガイド</summary>
+        <div class="guide-copy">
+          <h3>ゲームを探す・詳しく見る</h3><p>ホームでは基本ゲーム、検索では基本ゲームと拡張を閲覧できます。カードから詳細を開くと、人数・時間・ジャンル・メモ・所有状況・写真と、基本ゲーム／拡張の関係を確認できます。</p>
+          <h3>検索と時間分類</h3><p>ゲーム名・メモ、所有状況、人数、時間上限、時間分類、ジャンル、お気に入りを組み合わせて検索できます。軽量級は30分未満、中量級は30〜60分、重量級は60分超です。</p>
+          <h3>お気に入り</h3><p>ハートで登録・解除できます。お気に入りはこの端末の閲覧用アプリに保存され、管理用アプリや公開データには反映されません。</p>
+          <h3>オフライン</h3><p>一度取得したゲーム情報と、表示した写真はオフラインでも利用できます。まだ取得していない写真は表示されません。最新データの取得にはオンライン接続が必要です。</p>
+        </div>
+      </details>
+      <details class="settings-panel guide-disclosure">
+        <summary>プライバシーについて</summary>
+        <div class="guide-copy">
+          <p>このアプリ自身は検索履歴、お気に入り、閲覧状況などの利用者情報を収集・送信しません。お気に入りは閲覧用アプリ専用の端末内保存領域に保存され、公開元のデータを書き換えません。</p>
+          <p>公開データに含まれるゲーム情報・写真は、公開元がインターネット上で閲覧できる状態にした情報です。お気に入りや検索条件は公開元へ送信されません。</p>
+          <p>GitHub Pagesの提供に伴い、GitHubがアクセスログなどを処理する場合があります。これはアプリ自身による利用者情報の収集とは別です。詳細はGitHubのプライバシー情報をご確認ください。</p>
+          <p>閲覧用アプリと管理用アプリが同一オリジンの別パスで公開される場合、パスだけで完全なセキュリティ境界にはなりません。お気に入りは専用のデータベースと保存キーを使い、管理用アプリの保存領域や設定は読み書きしません。</p>
+        </div>
+      </details>
+      <details class="settings-panel guide-disclosure">
+        <summary>アプリ情報</summary>
+        <p><strong>ボドゲ閲覧</strong> — バージョン 1.0.0</p>
+        <p>公開されたボードゲーム情報を検索・閲覧するためのアプリです。ゲーム情報の登録・編集・削除、個人用バックアップ、診断、公開データの書き出し機能はありません。</p>
+        <p>検索・表示には既存の <code>catalog.js</code> を使用します。QRコード生成: qrcode-generator（MIT）。</p>
+      </details>
+    </section>
+    <section id="results-area" aria-live="polite">
+      <div class="view-switch" role="group" aria-label="ゲームの表示形式">
+        <button id="view-list" class="view-switch-button" type="button" aria-pressed="false">一覧</button>
+        <button id="view-cards" class="view-switch-button" type="button" aria-pressed="true">カード</button>
+      </div>
+      <div class="section-heading"><h2 id="results-heading">基本ゲーム</h2><span id="count"></span></div>
+      <div id="games" class="games"></div>
+      <p id="empty" class="empty" hidden></p>
+    </section>
+  </main>
+  <nav class="bottom-nav" aria-label="メインナビゲーション">
+    <button id="nav-home" type="button" data-screen="home" aria-current="page"><span aria-hidden="true">⌂</span>ホーム</button>
+    <button id="nav-search" type="button" data-screen="search" aria-current="false"><span aria-hidden="true">⌕</span>検索</button>
+    <button id="nav-favorites" type="button" data-screen="favorites" aria-current="false"><span aria-hidden="true">♡</span>お気に入り</button>
+  </nav>
+  <dialog id="first-run-guide" class="guide-dialog" aria-labelledby="guide-title">
+    <div class="guide-dialog-header"><p class="eyebrow">WELCOME</p><h2 id="guide-title">ボドゲ閲覧へようこそ</h2><p id="guide-page-counter" aria-live="polite"></p></div>
+    <article class="guide-page"><h3>公開ゲームを閲覧</h3><p>公開された基本ゲームと拡張の情報を検索・閲覧できます。ゲーム情報を登録・編集する機能はありません。</p></article>
+    <article class="guide-page" hidden><h3>検索して詳しく見る</h3><p>ゲーム名やメモ、人数、時間、ジャンルなどで検索できます。ゲームを選ぶと写真や所有状況、拡張との関係を確認できます。</p></article>
+    <article class="guide-page" hidden><h3>お気に入りは端末内だけに保存</h3><p>ハートで自分のお気に入りを登録できます。管理者のお気に入り状態は引き継がれず、この端末だけに保存されます。</p></article>
+    <article class="guide-page" hidden><h3>オフラインでも閲覧</h3><p>オンラインで一度データを取得すると、ゲーム情報と取得済み写真をオフラインでも見られます。最新データの更新にはインターネットが必要です。</p></article>
+    <div class="guide-dialog-actions"><button id="guide-back" class="secondary" type="button" hidden>戻る</button><button id="guide-skip" class="secondary" type="button">閉じる</button><button id="guide-next" class="primary" type="button">次へ</button><button id="guide-start" class="primary" type="button" hidden>閲覧を始める</button></div>
+  </dialog>
+  <footer>公開ゲーム情報を閲覧できます。</footer>
+</body>
+</html>

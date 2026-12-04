@@ -1,0 +1,67 @@
+body{min-width:320px;overflow-x:hidden}
+body header{position:sticky;top:0;z-index:5;background:#f7f8f3;padding:14px 24px}
+body header>div span{font-size:10px;letter-spacing:1.5px;color:#78867b}
+body main{padding:24px 24px calc(100px + env(safe-area-inset-bottom,0px))}
+body main h1{font-size:32px;letter-spacing:-.5px;margin:8px 0}
+body .app-screen{width:100%;min-width:0}
+body .screen-heading{display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:20px}
+body .screen-heading>div>p:last-child{color:#7b867c;font-size:14px}
+body .settings-panel{padding:20px;margin:0 0 16px;border:1px solid #e0e5db;border-radius:12px;background:#fff}
+body .settings-panel h2{margin-bottom:16px}
+body .settings-panel p,body .guide-copy p,body .guide-disclosure li{font-size:13px;line-height:1.9;color:#657368;overflow-wrap:anywhere}
+body .settings-panel code{overflow-wrap:anywhere}
+body .filters{grid-template-columns:minmax(0,1fr)}
+body .search-details{margin:-8px 0 20px}
+body .search-options{grid-template-columns:repeat(2,minmax(0,1fr))}
+body .game-title{cursor:pointer}
+body .detail-title,body .notes,body .game-genres{overflow-wrap:anywhere}
+body .card .favorite{width:44px;height:44px}
+body .view-switch{margin:0 0 16px}
+body .view-switch-button{min-height:44px}
+body .data-status{min-height:1.5em;margin:0 0 12px;color:#526c43;font-size:13px;line-height:1.7;overflow-wrap:anywhere}
+body .data-status[data-state=error]{color:#974d39}
+body .data-status[data-state=offline]{padding:10px;border-radius:8px;background:#faf0dd;color:#755c2d}
+body .last-updated{overflow-wrap:anywhere}
+body .app-share-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:16px 0}
+body .app-share-actions button{min-width:0;min-height:48px;padding:10px;border:1px solid #dce2d7;border-radius:8px;background:#fff;color:#526c43;font:inherit;font-size:13px;overflow-wrap:anywhere}
+body .app-share-actions button:first-child{border-color:#526c43;background:#526c43;color:#fff}
+body .app-share-qr{display:flex;flex-direction:column;align-items:center;margin-top:18px;padding-top:16px;border-top:1px solid #e0e5db}
+body .app-share-qr canvas{display:block;width:min(100%,280px);height:auto;padding:8px;border:1px solid #e0e5db;border-radius:8px;background:#fff}
+body .guide-disclosure>summary{min-height:48px;display:flex;align-items:center;cursor:pointer;font-size:15px;font-weight:600;color:#526c43}
+body .guide-disclosure h3{margin:18px 0 6px;font-size:15px}
+body .guide-disclosure ol{padding-left:22px}
+body .detail-photo{position:relative}
+body .detail-photo .photo-placeholder{position:absolute}
+body .viewer-photo{width:100%;height:100%;object-fit:cover}
+body .detail-photo .viewer-photo{object-fit:contain}
+body .card-art .viewer-photo{object-fit:cover}
+body .viewer-list-card{display:grid;grid-template-columns:52px minmax(0,1fr) 48px;align-items:center}
+body .viewer-list-card .card-art{display:flex;width:44px;height:44px;margin:4px;grid-row:1;align-self:center;border-radius:6px;font-size:22px}
+body .viewer-list-card .card-body{display:grid;grid-template-columns:minmax(0,1fr) 44px;gap:6px;grid-column:2;grid-row:1;align-items:center;padding:10px}
+body .viewer-list-card .card h3{grid-column:1/-1;margin:0;font-size:15px}
+body .viewer-list-card .card .details{grid-column:1;margin:0}
+body .viewer-list-card .favorite{position:static;grid-column:3;grid-row:1;margin:2px}
+body .card-body .game-title{min-width:0}
+body .viewer-detail-meta{margin-top:8px}
+body .viewer-detail-meta p{margin:8px 0}
+body .viewer-related{min-width:0;margin-top:24px;padding-top:18px;border-top:1px solid #e0e5db}
+body .viewer-related h2{margin-bottom:12px}
+body .viewer-related button{max-width:100%;min-height:44px;overflow-wrap:anywhere}
+body .viewer-related-row{display:flex;align-items:center;gap:10px;min-width:0;padding:8px 0;border-top:1px solid #edf0ea}
+body .viewer-related-row button{min-width:0}
+body #detail-content .detail-actions{margin-top:20px}
+body .bottom-nav{grid-template-columns:repeat(3,minmax(0,1fr))}
+body .empty{margin:12px 0}
+@media(max-width:500px){
+  body header{padding:12px 16px}
+  body header>div span{display:none}
+  body main{padding:20px 16px calc(92px + env(safe-area-inset-bottom,0px))}
+  body main h1{font-size:28px}
+  body .search-options{grid-template-columns:minmax(0,1fr)}
+  body .app-share-actions{grid-template-columns:1fr}
+  body .app-share-actions button{min-height:48px}
+  body .viewer-list-card{grid-template-columns:48px minmax(0,1fr) 48px}
+  body .viewer-list-card .card-body{grid-template-columns:minmax(0,1fr) 44px}
+  body .bottom-nav{gap:2px;padding-left:4px;padding-right:4px}
+  body .bottom-nav button{font-size:10px}
+}
