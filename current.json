@@ -1,21 +1,21 @@
 {
   "format": "boardgame-manager-public-release",
   "version": 1,
-  "releaseId": "e0585202-4ec1-4aef-ac2c-39bb7295dc9c",
-  "exportedAt": "2026-12-04T07:33:18.379Z",
+  "releaseId": "653d3d84-09fb-4c13-b4eb-7b9e652429e0",
+  "exportedAt": "2026-12-05T11:07:05.653Z",
   "counts": {
-    "games": 3,
-    "baseGames": 2,
-    "expansions": 1,
-    "genres": 15,
-    "photos": 2,
-    "files": 4
+    "games": 12,
+    "baseGames": 10,
+    "expansions": 2,
+    "genres": 16,
+    "photos": 10,
+    "files": 12
   },
   "files": {
     "games": {
       "name": "games.json",
-      "size": 2950,
-      "sha256": "b2597d37be3f5dff12b17674d0f9f1aecc1746194952b651dd91028da4a42689"
+      "size": 8666,
+      "sha256": "30dcb52fb93a3feee3e9c8ea82554b698739acdd0788086c4b33e09a5201f7aa"
     },
     "images": "images/"
   },
@@ -33,6 +33,62 @@
       "mimeType": "image/jpeg",
       "size": 601306,
       "sha256": "bd1d7fa90fa368936864cf58416162ebe1c6d2712c3667415ca01f0ba76f92cb"
+    },
+    {
+      "gameId": "1796374092264-2zmx7jof2md",
+      "fileName": "images/000003-aebe769338927b265dd9d32419af0c4e0b57c7024ca5fbfdf09b8f0206346af9.jpg",
+      "mimeType": "image/jpeg",
+      "size": 649784,
+      "sha256": "aebe769338927b265dd9d32419af0c4e0b57c7024ca5fbfdf09b8f0206346af9"
+    },
+    {
+      "gameId": "1796374327889-bpgkry90ht",
+      "fileName": "images/000004-b8e098565f7178b25dc42e223def474cde8aa06554554742d6c6c2f13ec3583a.jpg",
+      "mimeType": "image/jpeg",
+      "size": 581845,
+      "sha256": "b8e098565f7178b25dc42e223def474cde8aa06554554742d6c6c2f13ec3583a"
+    },
+    {
+      "gameId": "1796374598771-ld32lgva2hk",
+      "fileName": "images/000005-142239ac0baaef476d66a3f18e11e1d657ee1de2557483ae9b74d3da1406edff.jpg",
+      "mimeType": "image/jpeg",
+      "size": 573003,
+      "sha256": "142239ac0baaef476d66a3f18e11e1d657ee1de2557483ae9b74d3da1406edff"
+    },
+    {
+      "gameId": "1796374896734-ordvttjz3v8",
+      "fileName": "images/000006-c42f0ca34e13f4b8ba798e6fd5df55e8db4a71b15ce55e3e997b22d014d25bec.jpg",
+      "mimeType": "image/jpeg",
+      "size": 698177,
+      "sha256": "c42f0ca34e13f4b8ba798e6fd5df55e8db4a71b15ce55e3e997b22d014d25bec"
+    },
+    {
+      "gameId": "1796375366078-34nkr8fr09t",
+      "fileName": "images/000007-a8898f7aa58fd2b34619c032e594d677b1154aa31eb9e99a72ff4a23e2c3bb2d.jpg",
+      "mimeType": "image/jpeg",
+      "size": 626571,
+      "sha256": "a8898f7aa58fd2b34619c032e594d677b1154aa31eb9e99a72ff4a23e2c3bb2d"
+    },
+    {
+      "gameId": "1796446331452-yn7dwqx4mea",
+      "fileName": "images/000008-eb0ce6a0f8a90fa8582dc54090c653c5696a61318f9c6b42960be129cb364a65.jpg",
+      "mimeType": "image/jpeg",
+      "size": 524012,
+      "sha256": "eb0ce6a0f8a90fa8582dc54090c653c5696a61318f9c6b42960be129cb364a65"
+    },
+    {
+      "gameId": "1796446726608-vp60pp6j2rr",
+      "fileName": "images/000009-553beba670b3b5b6f35c84299422b2707c401f3f0b78a6055ebf67da642e4551.jpg",
+      "mimeType": "image/jpeg",
+      "size": 665297,
+      "sha256": "553beba670b3b5b6f35c84299422b2707c401f3f0b78a6055ebf67da642e4551"
+    },
+    {
+      "gameId": "1796454451945-1tb9pnyr5kw",
+      "fileName": "images/000010-fbc83be5880355fb60134b6797462893d7863b1c775187b0bd939ae0d845a53b.jpg",
+      "mimeType": "image/jpeg",
+      "size": 529420,
+      "sha256": "fbc83be5880355fb60134b6797462893d7863b1c775187b0bd939ae0d845a53b"
     }
   ]
 }

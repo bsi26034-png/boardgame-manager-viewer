@@ -61,6 +61,10 @@
     {
       "id": "builtin-15",
       "name": "アブストラクト"
+    },
+    {
+      "id": "custom-1796436459331-er90shar9n",
+      "name": "チキンレース"
     }
   ],
   "games": [
@@ -77,7 +81,7 @@
       "minutes": 30,
       "genreIds": [
         "builtin-01",
-        "builtin-02"
+        "builtin-15"
       ],
       "status": "owned",
       "favorite": true,
@@ -105,7 +109,7 @@
     },
     {
       "id": "1796368726709-prvtz0faahl",
-      "title": "スプレンダーシルクロード",
+      "title": "シルクロード",
       "gameType": "expansion",
       "minPlayers": 2,
       "maxPlayers": 4,
@@ -116,11 +120,11 @@
       "minutes": 45,
       "genreIds": [
         "builtin-01",
-        "builtin-02"
+        "builtin-15"
       ],
       "status": "owned",
       "favorite": false,
-      "notes": "",
+      "notes": "勝利条件の変更\n特殊能力の追加",
       "sortOrder": 2,
       "photo": null,
       "baseGameId": "1794462221001-qqmdr1cxx2o",
@@ -128,6 +132,195 @@
       "inheritRecommendedPlayers": false,
       "inheritMinutes": false,
       "inheritGenres": true
+    },
+    {
+      "id": "1796374092264-2zmx7jof2md",
+      "title": "カルカソンヌ",
+      "gameType": "base",
+      "minPlayers": 2,
+      "maxPlayers": 5,
+      "recommendedPlayers": [
+        2,
+        3,
+        4
+      ],
+      "minutes": 35,
+      "genreIds": [
+        "builtin-03",
+        "builtin-07"
+      ],
+      "status": "owned",
+      "favorite": false,
+      "notes": "タイルで道、町を作り得点を稼ぐ\nタイルがなくなった時最も得点の高い人の勝ち",
+      "sortOrder": 3,
+      "photo": "images/000003-aebe769338927b265dd9d32419af0c4e0b57c7024ca5fbfdf09b8f0206346af9.jpg"
+    },
+    {
+      "id": "1796374327889-bpgkry90ht",
+      "title": "ドミニオン",
+      "gameType": "base",
+      "minPlayers": 2,
+      "maxPlayers": 4,
+      "recommendedPlayers": [
+        2,
+        3
+      ],
+      "minutes": 30,
+      "genreIds": [
+        "builtin-05"
+      ],
+      "status": "owned",
+      "favorite": false,
+      "notes": "共通の場から自分だけのデッキを作り、得点を稼ぐ。\n属州がなくなった時、最も得点の高い人の勝ち",
+      "sortOrder": 4,
+      "photo": "images/000004-b8e098565f7178b25dc42e223def474cde8aa06554554742d6c6c2f13ec3583a.jpg"
+    },
+    {
+      "id": "1796374598771-ld32lgva2hk",
+      "title": "リトルタウンビルダーズ",
+      "gameType": "base",
+      "minPlayers": 2,
+      "maxPlayers": 4,
+      "recommendedPlayers": [
+        2,
+        3,
+        4
+      ],
+      "minutes": 30,
+      "genreIds": [
+        "builtin-06"
+      ],
+      "status": "owned",
+      "favorite": false,
+      "notes": "コマを置き、資源をもらう。資源で建築やミッションを達成して得点を稼ぐ。3ラウンド後得点の高い人の勝ち",
+      "sortOrder": 5,
+      "photo": "images/000005-142239ac0baaef476d66a3f18e11e1d657ee1de2557483ae9b74d3da1406edff.jpg"
+    },
+    {
+      "id": "1796374896734-ordvttjz3v8",
+      "title": "パッチワーク",
+      "gameType": "base",
+      "minPlayers": 2,
+      "maxPlayers": 2,
+      "recommendedPlayers": [
+        2
+      ],
+      "minutes": 30,
+      "genreIds": [
+        "builtin-02"
+      ],
+      "status": "owned",
+      "favorite": false,
+      "notes": "共通の場からピースを取り、個人ボードに置いて得点を稼ぐ。真ん中の駒がゴールに入った時得点の高い方の勝ち",
+      "sortOrder": 6,
+      "photo": "images/000006-c42f0ca34e13f4b8ba798e6fd5df55e8db4a71b15ce55e3e997b22d014d25bec.jpg"
+    },
+    {
+      "id": "1796375366078-34nkr8fr09t",
+      "title": "ニムト",
+      "gameType": "base",
+      "minPlayers": 2,
+      "maxPlayers": 10,
+      "recommendedPlayers": [
+        4,
+        5,
+        6
+      ],
+      "minutes": 30,
+      "genreIds": [
+        "builtin-14"
+      ],
+      "status": "owned",
+      "favorite": false,
+      "notes": "7並べみたいなゲーム。６枚目に置くと得点を得る。合計666点取ると負け",
+      "sortOrder": 7,
+      "photo": "images/000007-a8898f7aa58fd2b34619c032e594d677b1154aa31eb9e99a72ff4a23e2c3bb2d.jpg"
+    },
+    {
+      "id": "1796375729988-zaxyzglturm",
+      "title": "沈まぬ太陽",
+      "gameType": "expansion",
+      "minPlayers": 2,
+      "maxPlayers": 4,
+      "recommendedPlayers": [
+        3,
+        4
+      ],
+      "minutes": 45,
+      "genreIds": [
+        "builtin-01",
+        "builtin-15"
+      ],
+      "status": "owned",
+      "favorite": false,
+      "notes": "城の予約の追加\n新カードの追加",
+      "sortOrder": 8,
+      "photo": null,
+      "baseGameId": "1794462221001-qqmdr1cxx2o",
+      "inheritPlayers": true,
+      "inheritRecommendedPlayers": true,
+      "inheritMinutes": false,
+      "inheritGenres": true
+    },
+    {
+      "id": "1796446331452-yn7dwqx4mea",
+      "title": "ブロックス",
+      "gameType": "base",
+      "minPlayers": 2,
+      "maxPlayers": 4,
+      "recommendedPlayers": [
+        4
+      ],
+      "minutes": 20,
+      "genreIds": [
+        "builtin-07"
+      ],
+      "status": "owned",
+      "favorite": false,
+      "notes": "パズルの前ピースを置き、自分の陣地を広げる。自分のピースの角が繋がるように置くことに注意",
+      "sortOrder": 9,
+      "photo": "images/000008-eb0ce6a0f8a90fa8582dc54090c653c5696a61318f9c6b42960be129cb364a65.jpg"
+    },
+    {
+      "id": "1796446726608-vp60pp6j2rr",
+      "title": "ラブレター",
+      "gameType": "base",
+      "minPlayers": 2,
+      "maxPlayers": 5,
+      "recommendedPlayers": [
+        3,
+        4
+      ],
+      "minutes": 5,
+      "genreIds": [
+        "builtin-14"
+      ],
+      "status": "owned",
+      "favorite": false,
+      "notes": "山札を引き、カードを1枚捨てるだけ\nカードの効果で脱落もある",
+      "sortOrder": 10,
+      "photo": "images/000009-553beba670b3b5b6f35c84299422b2707c401f3f0b78a6055ebf67da642e4551.jpg"
+    },
+    {
+      "id": "1796454451945-1tb9pnyr5kw",
+      "title": "インカの黄金",
+      "gameType": "base",
+      "minPlayers": 3,
+      "maxPlayers": 6,
+      "recommendedPlayers": [
+        3,
+        4,
+        5
+      ],
+      "minutes": 20,
+      "genreIds": [
+        "custom-1796436459331-er90shar9n"
+      ],
+      "status": "owned",
+      "favorite": false,
+      "notes": "遺跡を探索して宝石を集めるゲーム\n5ラウンド後最も沢山の宝石わ集めた人の勝ち。トラップに注意",
+      "sortOrder": 11,
+      "photo": "images/000010-fbc83be5880355fb60134b6797462893d7863b1c775187b0bd939ae0d845a53b.jpg"
     }
   ]
 }
