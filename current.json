@@ -1,21 +1,21 @@
 {
   "format": "boardgame-manager-public-release",
   "version": 1,
-  "releaseId": "653d3d84-09fb-4c13-b4eb-7b9e652429e0",
-  "exportedAt": "2026-12-05T11:07:05.653Z",
+  "releaseId": "c02a3360-7378-4797-b9cb-4810d7fdae83",
+  "exportedAt": "2026-12-10T05:04:49.485Z",
   "counts": {
-    "games": 12,
-    "baseGames": 10,
-    "expansions": 2,
-    "genres": 16,
-    "photos": 10,
-    "files": 12
+    "games": 19,
+    "baseGames": 13,
+    "expansions": 6,
+    "genres": 17,
+    "photos": 13,
+    "files": 15
   },
   "files": {
     "games": {
       "name": "games.json",
-      "size": 8666,
-      "sha256": "30dcb52fb93a3feee3e9c8ea82554b698739acdd0788086c4b33e09a5201f7aa"
+      "size": 16171,
+      "sha256": "180c110851cba4f6bfc798dca037af0ccf1fc1b693477446c419b6478b9ac038"
     },
     "images": "images/"
   },
@@ -89,6 +89,27 @@
       "mimeType": "image/jpeg",
       "size": 529420,
       "sha256": "fbc83be5880355fb60134b6797462893d7863b1c775187b0bd939ae0d845a53b"
+    },
+    {
+      "gameId": "1796817211456-l8gqqvcvtm",
+      "fileName": "images/000011-cea831e0996368789b62313679720c5ad01d6f04ca6ad75b56aa03b836e33039.jpg",
+      "mimeType": "image/jpeg",
+      "size": 268923,
+      "sha256": "cea831e0996368789b62313679720c5ad01d6f04ca6ad75b56aa03b836e33039"
+    },
+    {
+      "gameId": "1796817395452-8owyekogkgx",
+      "fileName": "images/000012-d347f975347e115886c12746e103d97b98adabaf8ff46ecdf03a85d08f4b4682.jpg",
+      "mimeType": "image/jpeg",
+      "size": 310589,
+      "sha256": "d347f975347e115886c12746e103d97b98adabaf8ff46ecdf03a85d08f4b4682"
+    },
+    {
+      "gameId": "1796877057110-p9ta7euefh",
+      "fileName": "images/000013-e8a90687c24445778d1cff5de173fb686254069e697a76a3c46d86ef02950a80.jpg",
+      "mimeType": "image/jpeg",
+      "size": 242645,
+      "sha256": "e8a90687c24445778d1cff5de173fb686254069e697a76a3c46d86ef02950a80"
     }
   ]
 }

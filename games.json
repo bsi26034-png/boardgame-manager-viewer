@@ -65,6 +65,10 @@
     {
       "id": "custom-1796436459331-er90shar9n",
       "name": "チキンレース"
+    },
+    {
+      "id": "custom-1796816909975-u3rlhcwhgs",
+      "name": "ゴーアウト"
     }
   ],
   "games": [
@@ -150,7 +154,7 @@
         "builtin-07"
       ],
       "status": "owned",
-      "favorite": false,
+      "favorite": true,
       "notes": "タイルで道、町を作り得点を稼ぐ\nタイルがなくなった時最も得点の高い人の勝ち",
       "sortOrder": 3,
       "photo": "images/000003-aebe769338927b265dd9d32419af0c4e0b57c7024ca5fbfdf09b8f0206346af9.jpg"
@@ -171,7 +175,7 @@
       ],
       "status": "owned",
       "favorite": false,
-      "notes": "共通の場から自分だけのデッキを作り、得点を稼ぐ。\n属州がなくなった時、最も得点の高い人の勝ち",
+      "notes": "カードを購入し、自分だけのデッキを作り上げるゲーム。勝利点カードは得点になる一方で、デッキの動きを悪くするため、デッキの強化と得点獲得のバランスが重要。使用する10種類のカードの組み合わせによって、毎回異なる戦略を楽しめる。",
       "sortOrder": 4,
       "photo": "images/000004-b8e098565f7178b25dc42e223def474cde8aa06554554742d6c6c2f13ec3583a.jpg"
     },
@@ -321,6 +325,173 @@
       "notes": "遺跡を探索して宝石を集めるゲーム\n5ラウンド後最も沢山の宝石わ集めた人の勝ち。トラップに注意",
       "sortOrder": 11,
       "photo": "images/000010-fbc83be5880355fb60134b6797462893d7863b1c775187b0bd939ae0d845a53b.jpg"
+    },
+    {
+      "id": "1796815640432-y7e5x3jvxob",
+      "title": "湖畔の宿と大聖堂",
+      "gameType": "expansion",
+      "minPlayers": 2,
+      "maxPlayers": 6,
+      "recommendedPlayers": [
+        2,
+        3,
+        4
+      ],
+      "minutes": 45,
+      "genreIds": [
+        "builtin-03",
+        "builtin-07"
+      ],
+      "status": "owned",
+      "favorite": false,
+      "notes": "湖畔の宿：道の完成時、タイル1枚につき2点。未完成なら0点。\n・大聖堂：都市の完成時、タイル1枚・紋章1個につき3点。未完成なら0点。\n・大ミープル：通常のミープル2個分として扱う。得点自体は2倍にならない。",
+      "sortOrder": 12,
+      "photo": null,
+      "baseGameId": "1796374092264-2zmx7jof2md",
+      "inheritPlayers": false,
+      "inheritRecommendedPlayers": true,
+      "inheritMinutes": false,
+      "inheritGenres": true
+    },
+    {
+      "id": "1796816575698-62dek92e11x",
+      "title": "商人と建築士",
+      "gameType": "expansion",
+      "minPlayers": 2,
+      "maxPlayers": 6,
+      "recommendedPlayers": [
+        2,
+        3,
+        4
+      ],
+      "minutes": 45,
+      "genreIds": [
+        "builtin-03",
+        "builtin-07"
+      ],
+      "status": "owned",
+      "favorite": false,
+      "notes": "【追加ルール】\n・商人：商品がある都市を完成させた人が商品を獲得する。ゲーム終了時、商品3種類それぞれの最多所有者に10点。\n・建築士：都市や道にミープルと同時に配置する。その地形を自分で延長すると、建築士を回収して追加で1ターン行える。\n・豚：草原のミープルと同時に配置する。紋章のある都市が完成すると、すべての豚の得点計算を行う。豚がいる草原に接する完成済み都市1個につき3点を獲得し、豚を回収する。このときミープルも回収できる",
+      "sortOrder": 13,
+      "photo": null,
+      "baseGameId": "1796374092264-2zmx7jof2md",
+      "inheritPlayers": false,
+      "inheritRecommendedPlayers": true,
+      "inheritMinutes": false,
+      "inheritGenres": true
+    },
+    {
+      "id": "1796816796294-xz4mbib1v6",
+      "title": "ドラゴンと妖精",
+      "gameType": "expansion",
+      "minPlayers": 2,
+      "maxPlayers": 6,
+      "recommendedPlayers": [
+        2,
+        3,
+        4
+      ],
+      "minutes": 45,
+      "genreIds": [
+        "builtin-03",
+        "builtin-07"
+      ],
+      "status": "owned",
+      "favorite": false,
+      "notes": "【追加ルール】\n・ドラゴンの巣：タイルを配置するとドラゴンが出現・移動し、進行方向を決める。\n・ドラゴン：ドラゴンマークのタイルを引くと、配置前にドラゴンが直進する。行き止まりで方向を決め直し、合計2回移動する。通過先のミープルは持ち主の手元に戻される。\n・妖精：自分が得点を得られない道や都市を完成させると、盤面上の自分のミープルに配置できる。ドラゴンからミープルを守り、その地形の得点計算時に追加で3点を獲得する。\n・魔法の門：すでに配置されているタイルにもミープルを配置できる。\n・川：2方向に分岐する川の源流と、ドラゴンの巣がある湖が追加される",
+      "sortOrder": 14,
+      "photo": null,
+      "baseGameId": "1796374092264-2zmx7jof2md",
+      "inheritPlayers": false,
+      "inheritRecommendedPlayers": true,
+      "inheritMinutes": false,
+      "inheritGenres": true
+    },
+    {
+      "id": "1796817211456-l8gqqvcvtm",
+      "title": "オーディン",
+      "gameType": "base",
+      "minPlayers": 2,
+      "maxPlayers": 5,
+      "recommendedPlayers": [
+        3,
+        4
+      ],
+      "minutes": 15,
+      "genreIds": [
+        "custom-1796816909975-u3rlhcwhgs"
+      ],
+      "status": "owned",
+      "favorite": false,
+      "notes": "同じ色や数字のカードを組み合わせ、場に出ている数より大きな数を作って出すカードゲーム。カードを出すだけでなく、場のカードを1枚引き取るため、手札の組み合わせや出すタイミングが重要になる。",
+      "sortOrder": 15,
+      "photo": "images/000011-cea831e0996368789b62313679720c5ad01d6f04ca6ad75b56aa03b836e33039.jpg"
+    },
+    {
+      "id": "1796817395452-8owyekogkgx",
+      "title": "あいうえバトル",
+      "gameType": "base",
+      "minPlayers": 2,
+      "maxPlayers": 5,
+      "recommendedPlayers": [
+        3,
+        4,
+        5
+      ],
+      "minutes": 15,
+      "genreIds": [
+        "builtin-14"
+      ],
+      "status": "owned",
+      "favorite": false,
+      "notes": "お題に沿った言葉を考え、お互いの文字を推理して当て合う言葉当てゲーム。ひらがなを1文字ずつ宣言し、相手の隠された言葉を明らかにしていく。自分の言葉がすべて当てられないように、最後まで生き残ることを目指す。",
+      "sortOrder": 16,
+      "photo": "images/000012-d347f975347e115886c12746e103d97b98adabaf8ff46ecdf03a85d08f4b4682.jpg"
+    },
+    {
+      "id": "1796877057110-p9ta7euefh",
+      "title": "シーソルト&ペーパー",
+      "gameType": "base",
+      "minPlayers": 2,
+      "maxPlayers": 4,
+      "recommendedPlayers": [
+        3,
+        4
+      ],
+      "minutes": 30,
+      "genreIds": [
+        "builtin-02"
+      ],
+      "status": "owned",
+      "favorite": false,
+      "notes": "海をテーマにしたカードゲーム。カードの組み合わせで得点を稼ぎ、ペアを作ることで特殊効果を発動できる。7点以上でラウンド終了を宣言でき、さらに得点を狙うか、安全に終了するかの駆け引きが面白い。人魚カード4枚を集めると即勝利。",
+      "sortOrder": 17,
+      "photo": "images/000013-e8a90687c24445778d1cff5de173fb686254069e697a76a3c46d86ef02950a80.jpg"
+    },
+    {
+      "id": "1796877553023-ga09k54o9j7",
+      "title": "塩分追加パック",
+      "gameType": "expansion",
+      "minPlayers": 2,
+      "maxPlayers": 4,
+      "recommendedPlayers": [
+        3,
+        4
+      ],
+      "minutes": 30,
+      "genreIds": [
+        "builtin-02"
+      ],
+      "status": "owned",
+      "favorite": false,
+      "notes": "5種類・8枚の新カードを追加するミニ拡張。\n\n【追加カード】\n・クラゲ（2枚）：水泳と組み合わせて相手の次の手番を制限する。\n・ロブスター（1枚）：カニと組み合わせて山札5枚から1枚を獲得する。\n・カニの群れ（1枚）：カニ1枚につき1点。\n・ヒトデ（3枚）：ペアの特殊効果を放棄する代わりに3点獲得する。\n・タツノオトシゴ（1枚）：コレクターカードの代わりになる。\n\n基本ルールは変わらず、得点方法や戦略の幅が広がる。",
+      "sortOrder": 18,
+      "photo": null,
+      "baseGameId": "1796877057110-p9ta7euefh",
+      "inheritPlayers": true,
+      "inheritRecommendedPlayers": true,
+      "inheritMinutes": true,
+      "inheritGenres": true
     }
   ]
 }
