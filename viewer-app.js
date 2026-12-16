@@ -297,7 +297,9 @@ function render() {
       activeScreen === 'search' ? searchResults() : [];
   document.querySelector('#results-heading').textContent =
     activeScreen === 'search' ? '検索結果' : activeScreen === 'favorites' ? 'お気に入り' : '基本ゲーム';
-  const counts = BoardGameCatalog.countGameTypes(visible);
+  const counts = BoardGameCatalog.countGameTypes(
+  activeScreen === 'home' ? games : visible
+);
   document.querySelector('#count').textContent = `基本 ${counts.base}件 / 拡張 ${counts.expansion}件`;
   gamesElement.className = `games games--${viewMode}`;
   gamesElement.replaceChildren(...visible.map(cardFor));
