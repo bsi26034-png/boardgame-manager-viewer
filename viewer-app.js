@@ -24,9 +24,15 @@ let viewMode = 'cards';
 
 function element(tag, className = '', text = '') {
   const node = document.createElement(tag);
-  if (className) node.className = className;
+  node.className = className;
   node.textContent = text;
   return node;
+}
+
+function formatPlayers(game) {
+  return game.minPlayers === game.maxPlayers
+    ? `${game.minPlayers}人専用`
+    : `${game.minPlayers}〜${game.maxPlayers}人`;
 }
 
 function displayStatus(text, state = '') {
@@ -192,7 +198,7 @@ function cardFor(game) {
   if (viewMode === 'list') {
     body.append(element('span', 'badge game-type-badge', isExpansion ? '拡張セット' : '基本ゲーム'),
       gameButton(game),
-      element('p', 'details', `${game.minPlayers}〜${game.maxPlayers} 人 / ${game.minutes} 分`));
+      element('p', 'details', `${formatPlayers(game)} / ${game.minutes} 分`));
     if (isExpansion) {
       const base = games.find(item => item.id === game.baseGameId);
       body.append(element('p', 'details expansion-base-name', `基本ゲーム：${base?.title ?? '不明'}`));
@@ -202,7 +208,7 @@ function cardFor(game) {
     body.append(element('span', `badge ${game.status}`, game.status === 'owned' ? '持っている' : '気になる'),
       element('span', 'badge game-type-badge', isExpansion ? '拡張セット' : '基本ゲーム'),
       gameButton(game),
-      element('p', 'details', `${game.minPlayers}〜${game.maxPlayers} 人 / ${game.minutes} 分`));
+      element('p', 'details', `${formatPlayers(game)} / ${game.minutes} 分`));
     if (isExpansion) {
       const base = games.find(item => item.id === game.baseGameId);
       body.append(element('p', 'details expansion-base-name', `基本ゲーム：${base?.title ?? '不明'}`));
@@ -226,7 +232,7 @@ function detailsFor(game) {
     element('h1', 'detail-title', game.title));
   const metadata = element('div', 'viewer-detail-meta');
   metadata.append(
-    element('p', 'details', `対応人数：${game.minPlayers}〜${game.maxPlayers}人`),
+    element('p', 'details', `対応人数：${formatPlayers(game)}`),
     element('p', 'details', `おすすめ人数：${game.recommendedPlayers.length ?
       [...game.recommendedPlayers].sort((a, b) => a - b).map(value => `${value}人`).join('・') : '未設定'}`),
     element('p', 'details', `プレイ時間：${game.minutes}分`),
