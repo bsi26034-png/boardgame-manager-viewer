@@ -1,5 +1,5 @@
 const CACHE_PREFIX = 'boardgame-viewer-';
-const SHELL_CACHE = `${CACHE_PREFIX}shell-v2`;
+const SHELL_CACHE = `${CACHE_PREFIX}shell-v3`;
 const DATA_CACHE = `${CACHE_PREFIX}public-v1`;
 const SHELL_FILES = [
   './',
