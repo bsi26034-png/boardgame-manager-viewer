@@ -65,3 +65,39 @@ body .empty{margin:12px 0}
   body .bottom-nav{gap:2px;padding-left:4px;padding-right:4px}
   body .bottom-nav button{font-size:10px}
 }
+
+body .games.games--list .card-body {
+  grid-template-columns: minmax(0, 1fr);
+  min-width: 0;
+  gap: 4px;
+  padding: 10px;
+}
+
+body .games.games--list .game-type-badge {
+  grid-column: 1;
+  justify-self: start;
+  margin: 0;
+}
+
+body .games.games--list .game-title {
+  grid-column: 1;
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: 4px 0;
+  border: 0;
+  background: transparent;
+  color: #273c36;
+  font: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  text-align: left;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  writing-mode: horizontal-tb;
+}
+
+body .games.games--list .card .details {
+  grid-column: 1;
+  margin: 0;
+}
